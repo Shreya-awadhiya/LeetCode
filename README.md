@@ -230,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/Shreya-awadhiya/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Shreya-awadhiya/LeetCode/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1002-find-common-characters](https://github.com/Shreya-awadhiya/LeetCode/tree/master/1002-find-common-characters) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Shreya-awadhiya/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1108-defanging-an-ip-address](https://github.com/Shreya-awadhiya/LeetCode/tree/master/1108-defanging-an-ip-address) |
 | [1332-remove-palindromic-subsequences](https://github.com/Shreya-awadhiya/LeetCode/tree/master/1332-remove-palindromic-subsequences) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Shreya-awadhiya/LeetCode/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -362,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Shreya-awadhiya/LeetCode/tree/master/0225-implement-stack-using-queues) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Shreya-awadhiya/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Design
 |  |
 | ------- |
